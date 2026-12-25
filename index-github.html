@@ -1,0 +1,3427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmed Ibrahim Elemam — Data Analyst Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Ahmed Ibrahim Elemam — Data Analyst specializing in Excel, Power BI, Looker Studio, SQL Server, Python, and DAX to transform complex business data into actionable insights and decision dashboards.">
+  <meta name="author" content="Ahmed Ibrahim Elemam">
+
+  <!-- Open Graph / Social Sharing -->
+  <link rel="canonical" href="https://ahmeddelemamm.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ahmeddelemamm.github.io/">
+  <meta property="og:title" content="Ahmed Ibrahim Elemam — Data Analyst Portfolio">
+  <meta property="og:description"
+    content="Data Analyst specializing in Excel, Power BI, Looker Studio, SQL Server, Python, and DAX. Explore end-to-end data analytics projects and interactive business intelligence dashboards.">
+  <meta property="og:image" content="https://ahmeddelemamm.github.io/Images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ahmed Ibrahim Elemam — Data Analyst Portfolio">
+  <meta name="twitter:description"
+    content="Data Analyst specializing in Excel, Power BI, Looker Studio, SQL Server, Python, and DAX.">
+  <meta name="twitter:image" content="https://ahmeddelemamm.github.io/Images/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23163300'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,-apple-system,sans-serif' font-weight='900' font-size='16' fill='%239fe870'%3EAE%3C/text%3E%3C/svg%3E">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    /* ============================================================
+       WISE DESIGN SYSTEM TOKENS & RESET
+       ============================================================ */
+    :root {
+      --forest: #163300;
+      --lime: #9fe870;
+      --spruce: #054d28;
+      --linen: #e2f6d5;
+      --obsidian: #0e0f0c;
+      --charcoal: #454745;
+      --slate: #666866;
+      /* WCAG AA >= 4.5:1 contrast against --fog #e8ebe6 (4.70:1) */
+      --fog: #e8ebe6;
+      --paper: #ffffff;
+      --sand: #f6f8f2;
+      /* Refined warm beige / linen canvas */
+
+      --radius-pill: 9999px;
+      --radius-card: 10px;
+      --radius-large: 28px;
+
+      --hairline-light: 0 0 0 1px rgba(14, 15, 12, 0.12);
+      --hairline-dark: 0 0 0 1px rgba(255, 255, 255, 0.12);
+      --hairline-spruce: 0 0 0 1px rgba(159, 232, 112, 0.18);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--forest);
+      color: var(--paper);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 17.5px;
+      line-height: 1.5;
+      letter-spacing: -0.01em;
+      background-color: var(--forest);
+      color: var(--charcoal);
+      overflow-x: hidden;
+    }
+
+    /* Top Scroll-Progress Bar (3px lime fixed top) */
+    .scroll-progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 0%;
+      height: 3px;
+      background-color: var(--lime);
+      z-index: 999999;
+      pointer-events: none;
+      transition: width 40ms linear;
+    }
+
+    /* Global Layout Wrap */
+    .wrap {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Buttons, links, tags shape */
+    button,
+    input,
+    textarea,
+    select {
+      font-family: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      touch-action: manipulation;
+    }
+
+    /* Section Backgrounds in Strict Order:
+       Hero = forest, About = paper, Skills = fog, Services = paper with linen cards,
+       Featured Projects = forest with spruce cards, Training & Certifications = linen, Contact = forest */
+    .section-hero {
+      background-color: var(--sand);
+      color: var(--charcoal);
+      position: relative;
+    }
+
+    #about {
+      background-color: var(--paper);
+      color: var(--charcoal);
+    }
+
+    #skills {
+      background-color: var(--fog);
+      color: var(--charcoal);
+    }
+
+    #services {
+      background-color: var(--paper);
+      color: var(--charcoal);
+    }
+
+    #projects {
+      background-color: var(--forest);
+      color: var(--paper);
+    }
+
+    #experience,
+    #certifications {
+      background-color: var(--linen);
+      color: var(--charcoal);
+    }
+
+    #contact {
+      background-color: var(--forest);
+      color: var(--paper);
+    }
+
+    footer {
+      background-color: var(--forest);
+      color: rgba(255, 255, 255, 0.7);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* Section padding */
+    section {
+      padding: 100px 0;
+    }
+
+    .section-hero {
+      padding: 40px 0 90px 0;
+      min-height: 94vh;
+      display: flex;
+      align-items: center;
+    }
+
+    #certifications {
+      padding-top: 0;
+    }
+
+    /* Typography Hierarchy */
+    .hero-headline {
+      font-family: 'Inter', sans-serif;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.04em;
+      line-height: 0.88;
+      font-size: clamp(44px, 8.5vw, 105px);
+      color: var(--forest);
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-family: 'Inter', sans-serif;
+      font-size: clamp(32px, 5vw, 61px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      margin-bottom: 16px;
+    }
+
+    .light-section .section-title {
+      color: var(--obsidian);
+    }
+
+    .dark-section .section-title {
+      color: var(--paper);
+    }
+
+    /* Kickers & small badges: JetBrains Mono 500 */
+    .kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+
+    .light-section .kicker {
+      color: var(--forest);
+    }
+
+    .dark-section .kicker {
+      color: var(--lime);
+    }
+
+    .section-head {
+      margin-bottom: 48px;
+    }
+
+    .section-head p {
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    .light-section .section-head p {
+      color: var(--charcoal);
+    }
+
+    .dark-section .section-head p {
+      color: rgba(255, 255, 255, 0.75);
+    }
+
+    /* Tags: linen bg + forest text on light; spruce bg + lime text on dark */
+    .tag,
+    .pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12.5px;
+      font-weight: 500;
+      border-radius: var(--radius-pill);
+      padding: 6px 14px;
+      display: inline-flex;
+      align-items: center;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .light-section .tag,
+    .light-section .pill {
+      background-color: var(--linen);
+      color: var(--forest);
+      box-shadow: 0 0 0 1px rgba(22, 51, 0, 0.12);
+    }
+
+    .dark-section .tag,
+    .dark-section .pill {
+      background-color: var(--spruce);
+      color: var(--lime);
+      box-shadow: 0 0 0 1px rgba(159, 232, 112, 0.2);
+    }
+
+    /* Buttons: all buttons, tags, nav segments = 9999px radius */
+    button,
+    .btn-primary,
+    .btn-outline,
+    .btn-secondary,
+    .nav-pill,
+    .nav-cta-btn,
+    .see-all-btn,
+    .case-btn,
+    .repo-btn,
+    .form-submit-btn,
+    .clink {
+      border-radius: var(--radius-pill);
+      touch-action: manipulation;
+    }
+
+    /* Primary CTA = lime pill with forest text */
+    .btn-primary,
+    .form-submit-btn,
+    .case-btn {
+      background-color: var(--lime);
+      color: var(--forest);
+      font-weight: 700;
+      border: none;
+      padding: 14px 28px;
+      font-size: 15px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: transform 200ms cubic-bezier(.22, 1, .36, 1), background-color 200ms ease;
+      text-decoration: none;
+    }
+
+    .btn-primary:hover,
+    .form-submit-btn:hover,
+    .case-btn:hover {
+      transform: translateY(-2px);
+      background-color: #b1f087;
+    }
+
+    .btn-primary:active,
+    .form-submit-btn:active,
+    .case-btn:active {
+      transform: scale(0.98);
+    }
+
+    /* Secondary = underlined text link or 1px outlined pill; never two filled buttons side by side */
+    .btn-outline,
+    .repo-btn {
+      background-color: transparent;
+      color: var(--paper);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      font-weight: 600;
+      padding: 13px 24px;
+      font-size: 15px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: transform 200ms cubic-bezier(.22, 1, .36, 1), border-color 200ms ease, color 200ms ease;
+      text-decoration: none;
+    }
+
+    .btn-outline:hover,
+    .repo-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--lime);
+      color: var(--lime);
+    }
+
+    .btn-outline:active,
+    .repo-btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-link {
+      color: var(--forest);
+      text-decoration: underline;
+      font-weight: 600;
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    /* ============================================================
+       STICKY PILL-SHAPED SEGMENTED NAV BAR
+       ============================================================ */
+    #siteHeader {
+      position: sticky;
+      top: 14px;
+      z-index: 1000;
+      padding: 0 16px;
+      pointer-events: none;
+    }
+
+    .wise-nav {
+      pointer-events: auto;
+      max-width: 1220px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .nav-logo {
+      background: var(--obsidian);
+      color: var(--paper);
+      border: none;
+      border-radius: var(--radius-pill);
+      padding: 10px 20px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 900;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12);
+      white-space: nowrap;
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: transform 200ms ease;
+    }
+
+    .nav-logo span {
+      color: var(--lime);
+    }
+
+    .nav-logo:hover {
+      transform: translateY(-2px);
+    }
+
+    .nav-pill-group {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--obsidian);
+      border-radius: var(--radius-pill);
+      padding: 5px;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12);
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      white-space: nowrap;
+    }
+
+    .nav-pill-group::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-pill {
+      background: transparent;
+      border: none;
+      border-radius: var(--radius-pill);
+      color: rgba(255, 255, 255, 0.75);
+      font-family: 'Inter', sans-serif;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 8px 16px;
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: background-color 200ms ease, color 200ms ease, transform 200ms ease;
+      flex-shrink: 0;
+    }
+
+    .nav-pill:hover {
+      color: var(--paper);
+      transform: translateY(-1px);
+    }
+
+    .nav-pill.active {
+      background-color: var(--lime);
+      color: var(--forest);
+      font-weight: 700;
+    }
+
+    .nav-cta-btn {
+      background: var(--lime);
+      color: var(--forest);
+      border: none;
+      border-radius: var(--radius-pill);
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      font-size: 13.5px;
+      padding: 10px 22px;
+      cursor: pointer;
+      touch-action: manipulation;
+      white-space: nowrap;
+      box-shadow: 0 0 0 1px rgba(159, 232, 112, 0.3);
+      transition: transform 200ms ease, background-color 200ms ease;
+      flex-shrink: 0;
+    }
+
+    .nav-cta-btn:hover {
+      transform: translateY(-2px);
+      background-color: #b1f087;
+    }
+
+    @media (max-width: 960px) {
+      #siteHeader {
+        top: 8px;
+        padding: 0 8px;
+      }
+
+      .wise-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+      }
+
+      .nav-cta-btn {
+        display: none;
+      }
+
+      .nav-pill-group {
+        width: 100%;
+        padding: 4px;
+        gap: 2px;
+        justify-content: flex-start;
+      }
+
+      .nav-pill {
+        padding: 0 14px;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 12.5px;
+      }
+    }
+
+    /* ============================================================
+       HERO SECTION
+       ============================================================ */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: center;
+      gap: 48px;
+      width: 100%;
+    }
+
+    .hero-sub {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--forest);
+      margin-bottom: 20px;
+    }
+
+    .hero-sub em {
+      font-style: normal;
+      color: var(--spruce);
+      margin: 0 4px;
+    }
+
+    .hero-desc {
+      color: var(--charcoal);
+      font-size: 18px;
+      line-height: 1.55;
+      letter-spacing: -0.01em;
+      max-width: 580px;
+      margin-bottom: 32px;
+    }
+
+    .section-hero .btn-outline {
+      color: var(--forest);
+      border-color: rgba(22, 51, 0, 0.4);
+    }
+
+    .section-hero .btn-outline:hover {
+      background-color: var(--forest);
+      color: var(--paper);
+      border-color: var(--forest);
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Profile photo card in solid Spruce (with generous headroom and 4:5 aspect ratio) */
+    .hero-photo-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-photo-frame {
+      width: clamp(290px, 30vw, 360px);
+      aspect-ratio: 4 / 5;
+      background: radial-gradient(circle at 50% 32%, #086637 0%, #054d28 75%);
+      border: 1px solid rgba(159, 232, 112, 0.22);
+      border-radius: var(--radius-large);
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      position: relative;
+      margin: 0 auto;
+      box-shadow: 0 20px 50px rgba(22, 51, 0, 0.18), 0 0 30px rgba(159, 232, 112, 0.1);
+    }
+
+    .hero-photo-frame img {
+      width: auto;
+      height: 96%;
+      max-height: 96%;
+      object-fit: contain;
+      object-position: bottom center;
+      display: block;
+      transform: scale(1.13);
+      transform-origin: center 15%;
+      transition: transform 300ms ease;
+    }
+
+    .hero-photo-tag {
+      position: absolute;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: var(--forest);
+      color: var(--lime);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 16px;
+      border-radius: var(--radius-pill);
+      white-space: nowrap;
+      box-shadow: 0 0 0 1px rgba(159, 232, 112, 0.25);
+    }
+
+
+
+    /* ============================================================
+       ABOUT SECTION
+       ============================================================ */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .about-lead {
+      font-size: 20px;
+      line-height: 1.5;
+      font-weight: 600;
+      color: var(--obsidian);
+      margin-bottom: 20px;
+    }
+
+    .about-body p {
+      font-size: 17px;
+      line-height: 1.6;
+      color: var(--charcoal);
+      margin-bottom: 16px;
+    }
+
+    .stat-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .stat-row {
+      background: var(--fog);
+      border-radius: var(--radius-card);
+      padding: 22px;
+      box-shadow: var(--hairline-light);
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    .stat-row .n {
+      font-family: 'Inter', sans-serif;
+      font-size: 32px;
+      font-weight: 900;
+      color: var(--forest);
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .stat-row .t {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--obsidian);
+      margin-bottom: 4px;
+    }
+
+    .stat-row .d {
+      font-size: 14.5px;
+      color: var(--slate);
+      line-height: 1.4;
+    }
+
+
+
+    /* ============================================================
+       SKILLS SECTION
+       ============================================================ */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+
+    .skill-col {
+      background: var(--paper);
+      border-radius: var(--radius-card);
+      padding: 32px;
+      box-shadow: var(--hairline-light);
+    }
+
+    .skill-col h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--obsidian);
+      margin-bottom: 20px;
+    }
+
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    @media (max-width: 760px) {
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ============================================================
+       SERVICES SECTION (Services = paper with linen cards)
+       ============================================================ */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .svc {
+      background: var(--linen);
+      border-radius: var(--radius-card);
+      padding: 28px;
+      box-shadow: 0 0 0 1px rgba(14, 15, 12, 0.08);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: transform 200ms ease;
+    }
+
+    .svc:hover {
+      transform: translateY(-2px);
+    }
+
+    .svc-icon {
+      width: 26px;
+      height: 26px;
+      color: var(--forest);
+    }
+
+    .svc h4 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--obsidian);
+      margin-bottom: 8px;
+    }
+
+    .svc p {
+      font-size: 15.5px;
+      line-height: 1.5;
+      color: var(--charcoal);
+    }
+
+    /* ============================================================
+       FEATURED PROJECTS SECTION (forest with spruce cards)
+       Full-width showcase rows with stacked preview frames
+       Large dark cards = 28px radius
+       ============================================================ */
+    .projects-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+
+    .proj-featured {
+      background: var(--spruce);
+      border-radius: var(--radius-large);
+      padding: 40px;
+      box-shadow: var(--hairline-dark);
+      margin-bottom: 0;
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 44px;
+      align-items: center;
+      min-width: 0;
+      transition: transform 250ms cubic-bezier(.22, 1, .36, 1), box-shadow 250ms ease;
+    }
+
+    .proj-featured .proj-content {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      order: 1;
+    }
+
+    .proj-featured .frame-stack-container {
+      order: 2;
+      min-width: 0;
+    }
+
+    .proj-featured .proj-actions {
+      margin-top: 0;
+    }
+
+    .proj-badge {
+      background: rgba(159, 232, 112, 0.15);
+      color: var(--lime);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 5px 14px;
+      border-radius: var(--radius-pill);
+      display: inline-block;
+      margin-bottom: 14px;
+      box-shadow: 0 0 0 1px rgba(159, 232, 112, 0.2);
+    }
+
+    .proj-featured h3 {
+      font-size: clamp(24px, 3vw, 32px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+
+    .proj-featured h3 a {
+      color: var(--paper);
+      text-decoration: none;
+      transition: color 200ms ease;
+    }
+
+    .proj-featured h3 a:hover {
+      color: var(--lime);
+    }
+
+    .pdesc {
+      color: rgba(255, 255, 255, 0.75);
+      font-size: 16px;
+      line-height: 1.55;
+      margin-bottom: 20px;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .proj-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .repo-btn svg {
+      width: 17px;
+      height: 17px;
+      fill: currentColor;
+    }
+
+    /* Browser-style frame */
+    .frame-stack-container {
+      position: relative;
+    }
+
+    .frame-stack-container.has-stack::before,
+    .frame-stack-container.has-stack::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 14px;
+      pointer-events: none;
+      transition: transform 200ms ease;
+    }
+
+    .frame-stack-container.has-stack::before {
+      background-color: rgba(5, 77, 40, 0.65);
+      transform: translate(8px, 8px);
+      z-index: 1;
+      border: 1px solid rgba(159, 232, 112, 0.2);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .frame-stack-container.has-stack::after {
+      background-color: rgba(22, 51, 0, 0.85);
+      transform: translate(16px, 16px);
+      z-index: 0;
+      border: 1px solid rgba(159, 232, 112, 0.1);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .frame-stack-container>a {
+      position: relative;
+      z-index: 2;
+    }
+
+    .project-frame-btn {
+      display: block;
+      text-decoration: none;
+      background: #0d140a;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(159, 232, 112, 0.28);
+      box-shadow: 0 16px 42px rgba(0, 0, 0, 0.5), 0 0 28px rgba(159, 232, 112, 0.14);
+      transition: transform 250ms cubic-bezier(.22, 1, .36, 1), box-shadow 250ms ease, border-color 250ms ease;
+      position: relative;
+    }
+
+    @media (hover: hover) {
+      .project-frame-btn:hover {
+        transform: translateY(-5px);
+        border-color: rgba(159, 232, 112, 0.5);
+        box-shadow: 0 24px 55px rgba(0, 0, 0, 0.65), 0 0 45px rgba(159, 232, 112, 0.3);
+      }
+    }
+
+    .preview-browser-bar {
+      background: linear-gradient(180deg, #172413 0%, #0d140a 100%);
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-top-left-radius: 14px;
+      border-top-right-radius: 14px;
+      border-bottom: 1px solid rgba(159, 232, 112, 0.18);
+    }
+
+    .preview-browser-bar .browser-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      overflow: hidden;
+    }
+
+    .preview-browser-bar .browser-dots {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .preview-browser-bar .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+      opacity: 0.85;
+    }
+
+    .preview-browser-bar .dot:nth-child(1) {
+      background-color: #ff5f56;
+      box-shadow: 0 0 6px rgba(255, 95, 86, 0.5);
+    }
+
+    .preview-browser-bar .dot:nth-child(2) {
+      background-color: #ffbd2e;
+      box-shadow: 0 0 6px rgba(255, 189, 46, 0.5);
+    }
+
+    .preview-browser-bar .dot:nth-child(3) {
+      background-color: #27c93f;
+      box-shadow: 0 0 6px rgba(39, 201, 63, 0.5);
+    }
+
+    .preview-browser-bar .browser-url {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: #b5c4ad;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .preview-browser-bar .frame-badge {
+      position: static;
+      background: rgba(159, 232, 112, 0.15);
+      color: var(--lime);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      box-shadow: 0 0 0 1px rgba(159, 232, 112, 0.3);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Ambient Spotlight behind frame */
+    .frame-ambient-glow {
+      position: absolute;
+      inset: -15% -20%;
+      background: radial-gradient(ellipse at 50% 50%, rgba(159, 232, 112, 0.22) 0%, rgba(5, 77, 40, 0.12) 50%, transparent 72%);
+      filter: blur(28px);
+      pointer-events: none;
+      z-index: 0;
+      transition: opacity 300ms ease, transform 300ms ease;
+    }
+
+    .frame-stack-container:hover .frame-ambient-glow {
+      transform: scale(1.08);
+      opacity: 1;
+    }
+
+    .frame-thumb-area {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #080f05;
+      border-bottom-left-radius: 14px;
+      border-bottom-right-radius: 14px;
+    }
+
+    .frame-thumb-area.light-bg {
+      background: #ffffff;
+    }
+
+    /* Display glass lighting sheen overlay */
+    .frame-thumb-area::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.14) 0%, rgba(159, 232, 112, 0.05) 28%, transparent 60%);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    /* Soft border vignette blending image into frame */
+    .frame-thumb-area::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      box-shadow: inset 0 0 24px rgba(5, 77, 40, 0.35), inset 0 1px 2px rgba(255, 255, 255, 0.12), inset 0 -4px 12px rgba(0, 0, 0, 0.3);
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    .frame-thumb-area img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+      filter: brightness(0.97) contrast(1.02) saturate(1.03);
+      transform: scale(1);
+      transition: filter 300ms ease, transform 600ms cubic-bezier(.22, 1, .36, 1);
+    }
+
+    .project-frame-btn:hover .frame-thumb-area img {
+      filter: brightness(1) contrast(1.04) saturate(1.06);
+    }
+
+    @media (hover: hover) {
+      .project-frame-btn:hover .frame-thumb-area img {
+        transform: scale(1.03);
+      }
+
+      .project-frame-btn:hover .frame-hover-overlay {
+        opacity: 1;
+        visibility: visible;
+      }
+    }
+
+    .frame-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(14, 15, 12, 0.85);
+      color: var(--lime);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      box-shadow: 0 0 0 1px rgba(159, 232, 112, 0.3);
+      z-index: 5;
+    }
+
+    .frame-hover-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(14, 15, 12, 0.7);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 200ms ease, visibility 200ms ease;
+      color: var(--lime);
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      z-index: 4;
+    }
+
+    .frame-hover-overlay .gallery-icon {
+      width: 28px;
+      height: 28px;
+    }
+
+    .projects-all-cta {
+      text-align: center;
+      margin-top: 48px;
+    }
+
+    .see-all-btn {
+      background: var(--spruce);
+      border: 1px solid rgba(159, 232, 112, 0.3);
+      border-radius: var(--radius-pill);
+      color: var(--lime);
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 16px 36px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      transition: transform 200ms ease, background-color 200ms ease, border-color 200ms ease;
+    }
+
+    .see-all-btn:hover {
+      transform: translateY(-2px);
+      background-color: #075e32;
+      border-color: var(--lime);
+    }
+
+    .see-all-btn svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 900px) {
+      .projects-grid {
+        gap: 28px;
+      }
+
+      .proj-featured {
+        grid-template-columns: 1fr;
+        padding: 28px;
+        gap: 28px;
+      }
+    }
+
+    /* ============================================================
+       TRAINING & CERTIFICATIONS (linen background)
+       ============================================================ */
+    .timeline {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      padding-left: 44px;
+    }
+
+    /* Continuous vertical flow line */
+    .timeline::before {
+      content: '';
+      position: absolute;
+      top: 36px;
+      bottom: 36px;
+      left: 15px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--forest) 0%, rgba(22, 51, 0, 0.35) 75%, rgba(22, 51, 0, 0.12) 100%);
+      border-radius: 2px;
+      pointer-events: none;
+    }
+
+    .timeline-item {
+      position: relative;
+    }
+
+    /* Milestone node (circle on the flow line) */
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -35px;
+      top: 43px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--paper);
+      border: 3px solid var(--forest);
+      box-shadow: 0 0 0 3px rgba(159, 232, 112, 0.35);
+      z-index: 2;
+      transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      pointer-events: none;
+    }
+
+    /* Active / Present milestone node (first item) */
+    .timeline-item:first-child::before {
+      background: var(--lime);
+      border-color: var(--forest);
+      box-shadow: 0 0 0 3px rgba(22, 51, 0, 0.15), 0 0 10px rgba(159, 232, 112, 0.7);
+    }
+
+    /* Horizontal branch connector connecting dot to card */
+    .timeline-item::after {
+      content: '';
+      position: absolute;
+      left: -21px;
+      top: 49px;
+      width: 21px;
+      height: 2px;
+      background: rgba(22, 51, 0, 0.18);
+      z-index: 1;
+      transition: background 0.25s ease;
+      pointer-events: none;
+    }
+
+    .timeline-item:hover::before {
+      transform: scale(1.2);
+      border-color: var(--spruce);
+      background: var(--lime);
+      box-shadow: 0 0 0 4px rgba(159, 232, 112, 0.5), 0 0 14px rgba(159, 232, 112, 0.6);
+    }
+
+    .timeline-item:hover::after {
+      background: var(--forest);
+    }
+
+    .timeline-item:hover .exp-card {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(22, 51, 0, 0.08), var(--hairline-light);
+    }
+
+    .exp-card {
+      background: var(--paper);
+      border-radius: var(--radius-card);
+      padding: 28px;
+      box-shadow: var(--hairline-light);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .exp-card-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .exp-org-badge {
+      background: var(--forest);
+      color: var(--lime);
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      font-size: 14px;
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-pill);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .exp-heading-col {
+      flex: 1;
+    }
+
+    .exp-role-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .exp-role {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--obsidian);
+    }
+
+    .exp-present-badge {
+      background: var(--lime);
+      color: var(--forest);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+    }
+
+    .exp-meta,
+    .exp-submeta {
+      font-size: 14.5px;
+      color: var(--slate);
+      margin-top: 4px;
+    }
+
+    .exp-meta-sep {
+      margin: 0 6px;
+    }
+
+    .exp-stat-chip {
+      background: var(--fog);
+      color: var(--forest);
+      border-radius: var(--radius-pill);
+      padding: 6px 14px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .exp-stat-chip svg {
+      flex-shrink: 0;
+    }
+
+    .exp-summary {
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: var(--charcoal);
+      margin-bottom: 16px;
+    }
+
+    .exp-toggle-btn {
+      background: transparent;
+      border: none;
+      color: var(--forest);
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-bottom: 14px;
+    }
+
+    .exp-details-collapse {
+      display: none;
+      margin-bottom: 16px;
+    }
+
+    .exp-details-collapse.expanded {
+      display: block;
+    }
+
+    .exp-details-panel {
+      background: var(--fog);
+      border-radius: var(--radius-card);
+      padding: 16px;
+    }
+
+    .exp-detail-item {
+      margin-bottom: 8px;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .exp-detail-label {
+      color: var(--obsidian);
+      font-weight: 700;
+    }
+
+    .exp-detail-text {
+      color: var(--charcoal);
+    }
+
+    /* Certifications Grid */
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .cert-card {
+      background: var(--paper);
+      border-radius: var(--radius-card);
+      padding: 24px;
+      box-shadow: var(--hairline-light);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 200ms ease;
+    }
+
+    .cert-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .cert-card.featured {
+      box-shadow: 0 0 0 2px var(--forest);
+    }
+
+    .cert-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .cert-badge {
+      background: var(--forest);
+      color: var(--lime);
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      font-size: 13px;
+      width: 38px;
+      height: 38px;
+      border-radius: var(--radius-pill);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cert-meta-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .cert-year-tag {
+      background: var(--fog);
+      color: var(--forest);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      white-space: nowrap;
+    }
+
+    .cert-featured-tag {
+      background: var(--lime);
+      color: var(--forest);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+    }
+
+    .cert-name {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--obsidian);
+      margin-bottom: 6px;
+      line-height: 1.35;
+    }
+
+    .cert-issuer {
+      color: var(--slate);
+      font-size: 14px;
+    }
+
+    /* ============================================================
+       CONTACT SECTION (forest background, spruce form card)
+       ============================================================ */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 50px;
+      align-items: start;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .clink {
+      background: var(--spruce);
+      border-radius: var(--radius-card);
+      padding: 16px 20px;
+      color: var(--paper);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: var(--hairline-dark);
+      transition: transform 200ms ease, background-color 200ms ease;
+      border: none;
+      width: 100%;
+      text-align: left;
+    }
+
+    .clink:hover {
+      transform: translateY(-2px);
+      background: #075e32;
+    }
+
+    .clink-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      color: var(--lime);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .clink-val {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--paper);
+      margin-top: 2px;
+    }
+
+    .clink-arrow {
+      color: var(--lime);
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .contact-form-card {
+      background: var(--spruce);
+      border-radius: var(--radius-large);
+      padding: 36px;
+      box-shadow: var(--hairline-dark);
+    }
+
+    .form-head {
+      margin-bottom: 24px;
+    }
+
+    .form-head h3 {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--paper);
+      margin-bottom: 6px;
+    }
+
+    .form-head p {
+      color: rgba(255, 255, 255, 0.75);
+      font-size: 14.5px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.75);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .form-control {
+      width: 100%;
+      background: rgba(22, 51, 0, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius-card);
+      padding: 13px 16px;
+      color: var(--paper);
+      font-size: 15px;
+      font-family: 'Inter', sans-serif;
+      transition: border-color 200ms ease, box-shadow 200ms ease;
+    }
+
+    .form-control:focus {
+      border-color: var(--lime);
+      outline: none;
+      box-shadow: 0 0 0 2px rgba(159, 232, 112, 0.3);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-status {
+      margin-top: 14px;
+      font-size: 14px;
+      padding: 10px 14px;
+      border-radius: var(--radius-card);
+      display: none;
+    }
+
+    .form-status.success {
+      display: block;
+      background: rgba(159, 232, 112, 0.2);
+      color: var(--lime);
+      box-shadow: 0 0 0 1px var(--lime);
+    }
+
+    .form-status.error {
+      display: block;
+      background: rgba(255, 100, 100, 0.2);
+      color: #ff9999;
+      box-shadow: 0 0 0 1px #ff9999;
+    }
+
+    @media (max-width: 860px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ============================================================
+       FOOTER
+       ============================================================ */
+    footer {
+      padding: 40px 0;
+    }
+
+    footer .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 14.5px;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    /* ============================================================
+       MODALS & LIGHTBOX (Consistent with Wise system)
+       ============================================================ */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(14, 15, 12, 0.85);
+      z-index: 10000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 250ms ease, visibility 250ms ease;
+    }
+
+    .modal-backdrop.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .modal {
+      background: var(--paper);
+      color: var(--obsidian);
+      border-radius: var(--radius-large);
+      padding: 36px;
+      max-width: 640px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+      position: relative;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: var(--fog);
+      color: var(--obsidian);
+      border: none;
+      border-radius: var(--radius-pill);
+      width: 36px;
+      height: 36px;
+      font-size: 20px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 200ms ease;
+    }
+
+    .modal-close:hover {
+      background: #d8ddd5;
+    }
+
+    #modalTitle {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--obsidian);
+      margin-bottom: 20px;
+    }
+
+    .modal-step {
+      background: var(--linen);
+      border-radius: var(--radius-card);
+      padding: 14px 18px;
+      margin-bottom: 10px;
+    }
+
+    .modal-step .k {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--forest);
+      margin-bottom: 4px;
+      letter-spacing: 0.05em;
+    }
+
+    .modal-step .v {
+      font-size: 14.5px;
+      color: var(--charcoal);
+      line-height: 1.5;
+    }
+
+    .contact-choice-btn {
+      background: var(--forest);
+      color: var(--lime);
+      border-radius: var(--radius-pill);
+      padding: 14px 20px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14.5px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      transition: transform 200ms ease, background-color 200ms ease;
+    }
+
+    .contact-choice-btn:hover {
+      transform: translateY(-2px);
+      background-color: var(--spruce);
+    }
+
+    /* ============================================================
+       ANIMATIONS SPECIFICATION:
+       Wrap everything in prefers-reduced-motion: no-preference
+       Hidden state applied only when JS is running (.js class)
+       ============================================================ */
+    .line-mask {
+      display: block;
+      overflow: hidden;
+    }
+
+    .line-inner {
+      display: inline-block;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+
+      /* 1. Scroll-triggered enter: translateY(48px)+opacity 0 to rest, 700ms cubic-bezier(.22,1,.36,1) */
+      html.js .reveal-item {
+        opacity: 0;
+        transform: translateY(48px);
+        transition: opacity 700ms cubic-bezier(.22, 1, .36, 1), transform 700ms cubic-bezier(.22, 1, .36, 1);
+        transition-delay: calc(min(var(--i, 0), 4) * 80ms);
+        will-change: opacity, transform;
+      }
+
+      html.js .reveal-item.revealed {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* 2. Hero headline reveals line by line: translateY(110%) to 0 on load, 120ms stagger */
+      html.js .line-inner {
+        transform: translateY(110%);
+        transition: transform 700ms cubic-bezier(.22, 1, .36, 1);
+        transition-delay: calc(var(--i, 0) * 120ms);
+        will-change: transform;
+      }
+
+      html.js .hero-revealed .line-inner {
+        transform: translateY(0);
+      }
+
+      /* 3. Project card images: scale 1.06 to 1 while card slides in */
+      html.js .proj-featured .frame-thumb-area img {
+        transform: scale(1.06);
+      }
+
+      html.js .proj-featured.revealed .frame-thumb-area img {
+        transform: scale(1);
+      }
+    }
+
+    /* Interactive Cursor Glow / Mouse Shadow (lighter & smoother) */
+    .cursor-glow {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 360px;
+      height: 360px;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 99998;
+      opacity: 1;
+      background: radial-gradient(circle, rgba(159, 232, 112, 0.16) 0%, rgba(5, 77, 40, 0.09) 40%, rgba(22, 51, 0, 0.03) 60%, transparent 74%);
+      filter: blur(10px);
+      transform: translate3d(-50%, -50%, 0);
+      will-change: transform;
+    }
+
+    @media (max-width: 768px) {
+      .cursor-glow {
+        display: none !important;
+      }
+    }
+
+
+    /* ============================================================
+       TABLET & MOBILE RESPONSIVE POLISH
+       ============================================================ */
+    @media (max-width: 1024px) {
+      section {
+        padding: 75px 0;
+      }
+
+      .section-hero {
+        padding: 30px 0 70px 0;
+        min-height: auto;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 36px;
+      }
+
+      .hero-photo-frame {
+        width: clamp(270px, 32vw, 330px);
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+      }
+
+      .projects-grid {
+        gap: 28px;
+      }
+
+      .proj-featured {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 32px;
+        gap: 28px;
+      }
+    }
+
+    /* Small Tablet (769px to 860px): Single-column hero, photo below text, no clipping */
+    @media (max-width: 860px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 36px;
+        text-align: left;
+      }
+
+      .hero-photo-wrap {
+        order: 2;
+        margin-top: 10px;
+      }
+
+      .hero-headline {
+        font-size: clamp(34px, 7vw, 54px);
+        line-height: 0.95;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: 55px 0;
+      }
+
+      .wrap {
+        padding: 0 18px;
+      }
+
+      #siteHeader {
+        top: 6px;
+        padding: 0 8px;
+      }
+
+      .wise-nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .nav-logo {
+        font-size: 13px;
+        padding: 8px 16px;
+      }
+
+      .nav-pill-group {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        white-space: nowrap;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+        padding: 4px;
+        gap: 2px;
+        justify-content: flex-start;
+      }
+
+      .nav-pill {
+        padding: 0 14px;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 12.5px;
+        flex-shrink: 0;
+      }
+
+      .nav-cta-btn {
+        display: none !important;
+      }
+
+      /* Hero Mobile */
+      .section-hero {
+        padding: 24px 0 50px 0;
+      }
+
+      .hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+        text-align: left;
+      }
+
+      .hero-headline {
+        font-size: clamp(30px, 8.2vw, 44px);
+        line-height: 0.95;
+        letter-spacing: -0.03em;
+        margin-bottom: 18px;
+      }
+
+      .hero-sub {
+        font-size: 12px;
+        margin-bottom: 14px;
+        line-height: 1.4;
+      }
+
+      .hero-desc {
+        font-size: 16px;
+        line-height: 1.5;
+        margin-bottom: 24px;
+      }
+
+      .hero-ctas {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 10px;
+      }
+
+      .hero-ctas button,
+      .hero-ctas a {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+        padding: 13px 20px;
+        font-size: 14.5px;
+      }
+
+      .hero-photo-wrap {
+        order: 2;
+        margin-top: 10px;
+      }
+
+      .hero-photo-frame {
+        width: clamp(250px, 74vw, 310px);
+        aspect-ratio: 4 / 5;
+        border-radius: 24px;
+      }
+
+      /* About Mobile */
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .section-title {
+        font-size: clamp(28px, 6.8vw, 38px);
+        line-height: 1.1;
+      }
+
+      .about-lead {
+        font-size: 18px;
+      }
+
+      .about-body p {
+        font-size: 15.5px;
+      }
+
+      .stat-list {
+        gap: 12px;
+      }
+
+      .stat-row {
+        padding: 16px 18px;
+        gap: 14px;
+      }
+
+      .stat-row .n {
+        font-size: 26px;
+      }
+
+      /* Skills Mobile */
+      .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .skill-col {
+        padding: 24px 18px;
+      }
+
+      /* Services Mobile */
+      .services-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .svc {
+        padding: 22px 18px;
+      }
+
+      /* Projects Mobile */
+      .projects-grid {
+        gap: 22px;
+      }
+
+      .proj-featured {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 20px 16px;
+        border-radius: 20px;
+        gap: 18px;
+        margin-bottom: 0;
+        box-sizing: border-box;
+      }
+
+      .proj-featured>* {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .frame-stack-container {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .project-frame-btn {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+      }
+
+      .preview-browser-bar .browser-left {
+        min-width: 0;
+      }
+
+      .proj-featured h3 {
+        font-size: 22px;
+        margin-bottom: 10px;
+      }
+
+      .pdesc {
+        font-size: 14.5px;
+        line-height: 1.5;
+        margin-bottom: 16px;
+      }
+
+      .tag-row {
+        gap: 6px;
+        margin-bottom: 18px;
+      }
+
+      .proj-actions {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 10px;
+      }
+
+      .proj-actions button,
+      .proj-actions a {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+        padding: 13px 20px;
+        font-size: 14px;
+      }
+
+      .frame-stack-container.has-stack::before {
+        transform: translate(4px, 4px);
+      }
+
+      .frame-stack-container.has-stack::after {
+        transform: translate(8px, 8px);
+      }
+
+      .see-all-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 14px 20px;
+        font-size: 14px;
+      }
+
+      /* Experience Mobile */
+      .timeline {
+        gap: 20px;
+        padding-left: 28px;
+      }
+
+      .timeline::before {
+        left: 8px;
+        top: 26px;
+        bottom: 26px;
+      }
+
+      .timeline-item::before {
+        left: -25px;
+        top: 33px;
+        width: 12px;
+        height: 12px;
+        border-width: 2.5px;
+      }
+
+      .timeline-item::after {
+        left: -13px;
+        top: 38px;
+        width: 13px;
+      }
+
+      .exp-card {
+        padding: 20px 16px;
+      }
+
+      .exp-card-header {
+        gap: 12px;
+      }
+
+      .exp-org-badge {
+        width: 38px;
+        height: 38px;
+        font-size: 12px;
+      }
+
+      .exp-role {
+        font-size: 17px;
+      }
+
+      /* Certifications Mobile */
+      .cert-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .cert-card {
+        padding: 20px 16px;
+      }
+
+      /* Contact Mobile */
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .contact-form-card {
+        padding: 22px 16px;
+        border-radius: 20px;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .form-control {
+        padding: 11px 14px;
+        font-size: 14px;
+      }
+
+      .clink {
+        padding: 13px 16px;
+      }
+
+      /* Footer Mobile */
+      footer .wrap {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+      }
+
+      /* Modal Mobile */
+      .modal {
+        padding: 24px 18px;
+        border-radius: 20px;
+        width: 95%;
+        max-height: 88vh;
+      }
+    }
+
+
+    /* Prevent sticky header from overlapping section titles */
+    section,
+    #about,
+    #skills,
+    #services,
+    #projects,
+    #experience,
+    #certifications,
+    #contact {
+      scroll-margin-top: 90px;
+    }
+
+
+    /* Symmetrical sub-headings for right-side columns */
+    .stat-column-heading {
+      font-family: 'Inter', sans-serif;
+      font-size: clamp(22px, 2.8vw, 30px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--obsidian);
+      margin-bottom: 24px;
+      line-height: 1.2;
+    }
+
+    .contact-col-heading {
+      font-family: 'Inter', sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--paper);
+      margin-bottom: 6px;
+      letter-spacing: -0.02em;
+    }
+
+    .contact-channels-col {
+      display: flex;
+      flex-direction: column;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Interactive Cursor Glow (Follows Mouse) -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Top 3px Lime Scroll-Progress Bar -->
+  <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+  <!-- STICKY PILL-SHAPED SEGMENTED NAV BAR -->
+  <header id="siteHeader">
+    <nav class="wise-nav">
+      <button type="button" data-target="top" class="nav-logo">Ahmed Ibrahim <span>Elemam</span></button>
+      <div class="nav-pill-group">
+        <button type="button" data-target="about" class="nav-pill">About</button>
+        <button type="button" data-target="skills" class="nav-pill">Skills</button>
+        <button type="button" data-target="services" class="nav-pill">Services</button>
+        <button type="button" data-target="projects" class="nav-pill">Projects</button>
+        <button type="button" data-target="experience" class="nav-pill">Experience</button>
+        <button type="button" data-target="certifications" class="nav-pill">Certifications</button>
+        <button type="button" data-target="contact" class="nav-pill">Contact</button>
+      </div>
+      <button type="button" data-target="contact" class="nav-cta-btn">Let's Work Together</button>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- 1. HERO SECTION (forest background) -->
+    <section class="section-hero light-section">
+      <div class="wrap hero-grid">
+        <div class="reveal-item" style="--i:0">
+          <h1 class="hero-headline" id="heroHeadline">
+            <span class="line-mask"><span class="line-inner" style="--i:0">DATA IS EVERYWHERE,</span></span>
+            <span class="line-mask"><span class="line-inner" style="--i:1">BUT INSIGHTS ARE RARE.</span></span>
+          </h1>
+          <div class="hero-sub">Data Analyst <em>/</em> Excel <em>/</em> Power BI <em>/</em> Looker Studio <em>/</em> SQL Server <em>/</em> Python</div>
+          <p class="hero-desc">I'm Ahmed Elemam, a Data Analyst working with Excel, Power Query, SQL Server, Power BI, Looker Studio, and DAX
+            to transform complex business data into reliable reports and actionable dashboards.</p>
+          <div class="hero-ctas">
+            <button type="button" data-target="projects" class="btn-primary">View My Projects</button>
+            <a href="https://drive.google.com/file/d/1zBYEbyM1PoRHMznt13gD3o2sZ3kTLoul/view?usp=sharing" target="_blank"
+              rel="noopener noreferrer" class="btn-outline cv-view"
+              aria-label="Preview Ahmed Ibrahim Elemam resume PDF in a new tab">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+              <span>Preview Resume</span>
+            </a>
+            <button type="button" data-target="contact" class="btn-outline">Let's Connect</button>
+          </div>
+        </div>
+        <div class="hero-photo-wrap reveal-item" style="--i:1">
+          <div class="hero-photo-frame">
+            <img
+              src="Images/ahmed-elemam.png"
+              alt="Ahmed Ibrahim Elemam">
+          </div>
+          <div class="hero-photo-tag">Ahmed Ibrahim Elemam</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION (paper background) -->
+    <section id="about" class="light-section">
+      <div class="wrap">
+        <div class="section-head reveal-item" style="--i:0">
+          <div class="kicker">About</div>
+          <h2 class="section-title">Good data means nothing if no one understands it.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-body reveal-item" style="--i:1">
+            <p class="about-lead">I'm a Data Analyst focused on turning data into clear and actionable insights through
+              structured analysis and thoughtful dashboard design.</p>
+            <p>I help teams and clients better understand their data by focusing not only on numbers, but on the story
+              and decisions behind them. Through careful data cleaning, structured analysis, and clean dashboard
+              layouts, I aim to make complex data straightforward to explore and act upon.</p>
+            <p>I have completed practical projects using Excel, Power Query, Power BI, DAX, Looker Studio, SQL, and SQL Server, and I continuously
+              refine my approach to deliver analysis that is both technically sound and easy for decision-makers to use.
+            </p>
+            <p class="text-secondary" style="font-size:15px;margin-bottom:24px;">If you have a data-related project or
+              an opportunity to collaborate, feel free to reach out.</p>
+            <button type="button" data-target="contact" class="btn-primary">Get In Touch</button>
+          </div>
+          <div class="stat-list reveal-item" style="--i:2">
+            <div class="stat-row">
+              <div class="n">01</div>
+              <div>
+                <div class="t">Engineering Foundation</div>
+                <div class="d">Computer Engineering &amp; Automatic Control, Tanta University</div>
+              </div>
+            </div>
+            <div class="stat-row">
+              <div class="n">02</div>
+              <div>
+                <div class="t">Data Analysis</div>
+                <div class="d">Excel, SQL, Power BI &amp; Python</div>
+              </div>
+            </div>
+            <div class="stat-row">
+              <div class="n">03</div>
+              <div>
+                <div class="t">End-to-End Projects</div>
+                <div class="d">From raw data to insights and dashboards</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS SECTION (fog background) -->
+    <section id="skills" class="light-section">
+      <div class="wrap">
+        <div class="section-head reveal-item" style="--i:0">
+          <div class="kicker">Skills</div>
+          <h2 class="section-title">What I work with, day to day.</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-col reveal-item" style="--i:1">
+            <h3>Core Analytics Skills</h3>
+            <div class="pill-group">
+              <span class="pill">Data Cleaning</span>
+              <span class="pill">Data Transformation</span>
+              <span class="pill">Exploratory Data Analysis</span>
+              <span class="pill">KPI Analysis</span>
+              <span class="pill">Business Analysis</span>
+              <span class="pill">Data Visualization</span>
+              <span class="pill">Data Modeling</span>
+              <span class="pill">Relational Modeling</span>
+              <span class="pill">Dashboard Development</span>
+              <span class="pill">Reporting</span>
+              <span class="pill">Customer Analytics</span>
+              <span class="pill">Sales Analytics</span>
+            </div>
+          </div>
+          <div class="skill-col reveal-item" style="--i:2">
+            <h3>Tools &amp; Technologies</h3>
+            <div class="pill-group">
+              <span class="pill">Excel</span>
+              <span class="pill">Power Query</span>
+              <span class="pill">Power BI</span>
+              <span class="pill">DAX</span>
+              <span class="pill">Looker Studio</span>
+              <span class="pill">SQL</span>
+              <span class="pill">SQL Server</span>
+              <span class="pill">Python</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SERVICES SECTION (paper background with linen cards) -->
+    <section id="services" class="light-section">
+      <div class="wrap">
+        <div class="section-head reveal-item" style="--i:0">
+          <div class="kicker">Services</div>
+          <h2 class="section-title">How I can help with your data.</h2>
+        </div>
+        <div class="services-grid">
+          <div class="svc reveal-item" style="--i:0">
+            <div><svg class="svc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 19V10M12 19V5M20 19v-7" />
+              </svg></div>
+            <div>
+              <h4>Data Analysis</h4>
+              <p>Analyze datasets to identify trends, patterns, KPIs, and actionable insights.</p>
+            </div>
+          </div>
+          <div class="svc reveal-item" style="--i:1">
+            <div><svg class="svc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 5h18M3 12h18M3 19h18" />
+              </svg></div>
+            <div>
+              <h4>Excel Analysis</h4>
+              <p>Clean, transform and organize data using Excel and Power Query.</p>
+            </div>
+          </div>
+          <div class="svc reveal-item" style="--i:2">
+            <div><svg class="svc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg></div>
+            <div>
+              <h4>Power BI Dashboards</h4>
+              <p>Interactive dashboards with meaningful KPIs, visuals and filters.</p>
+            </div>
+          </div>
+          <div class="svc reveal-item" style="--i:3">
+            <div><svg class="svc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 7h16M4 12h10M4 17h13" />
+              </svg></div>
+            <div>
+              <h4>SQL Queries &amp; Database Analysis</h4>
+              <p>Retrieve, filter, aggregate and analyze data straight from the database.</p>
+            </div>
+          </div>
+          <div class="svc reveal-item" style="--i:0">
+            <div><svg class="svc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 3v18M5 10l7-7 7 7" />
+              </svg></div>
+            <div>
+              <h4>Data Cleaning &amp; Transformation</h4>
+              <p>Prepare raw, inconsistent datasets for reliable analysis.</p>
+            </div>
+          </div>
+          <div class="svc reveal-item" style="--i:1">
+            <div><svg class="svc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg></div>
+            <div>
+              <h4>Python Data Analysis</h4>
+              <p>Use Python to manipulate data and extract insights.</p>
+            </div>
+          </div>
+          <div class="svc reveal-item" style="--i:2">
+            <div><svg class="svc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+              </svg></div>
+            <div>
+              <h4>Data Modeling</h4>
+              <p>Design structured data models that support efficient analysis and reporting.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FEATURED PROJECTS SECTION (forest with spruce cards) -->
+    <section id="projects" class="dark-section">
+      <div class="wrap">
+        <div class="section-head reveal-item" style="--i:0">
+          <div class="kicker">Featured Projects</div>
+          <h2 class="section-title">Work that shows the full path from data to decision.</h2>
+          <p>Projects across Excel, Power BI, Looker Studio and SQL Server, from raw data to insights.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 1. Medical Lab Performance Dashboard (Looker Studio) -->
+          <div class="proj-featured reveal-item" style="--i:1">
+            <div class="frame-stack-container has-stack">
+              <div class="frame-ambient-glow" aria-hidden="true"></div>
+              <a href="https://datastudio.google.com/reporting/bedd0868-b727-4a65-9711-d63b5744367b" target="_blank"
+                rel="noopener noreferrer" class="project-frame-btn"
+                aria-label="Open Medical Lab Performance Dashboard in Looker Studio">
+                <div class="preview-browser-bar">
+                  <div class="browser-left">
+                    <div class="browser-dots">
+                      <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                    </div>
+                    <span class="browser-url">Medical Lab — Looker Studio</span>
+                  </div>
+                  <span class="frame-badge">3 Pages</span>
+                </div>
+                <div class="frame-thumb-area light-bg">
+                  <img id="cardImgMedicalLab" width="1280" height="720"
+                    alt="Medical Lab Performance Dashboard — Executive Overview" loading="eager" />
+                  <div class="frame-hover-overlay">
+                    <svg class="gallery-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    <span>Open Live Dashboard ↗</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="proj-content">
+              <span class="proj-badge">Looker Studio · Operations &amp; Finance</span>
+              <h3><a class="plink" href="https://github.com/ahmeddelemamm/Medical-Lab-Performance-Dashboard"
+                  target="_blank" rel="noopener noreferrer">Medical Lab Performance Dashboard</a></h3>
+              <p class="pdesc">Three-page dashboard (Executive, Operations, Finance) analyzing 3,000 medical lab orders
+                to uncover SLA delays, revenue trends and discount leakage.</p>
+              <div class="tag-row">
+                <span class="tag">Looker Studio</span>
+                <span class="tag">KPI Analysis</span>
+                <span class="tag">Operations Analytics</span>
+                <span class="tag">Finance Analytics</span>
+              </div>
+              <div class="proj-actions">
+                <button type="button" class="case-btn" onclick="openModal('medical')">View Case Study</button>
+                <a class="repo-btn"
+                  href="https://datastudio.google.com/reporting/bedd0868-b727-4a65-9711-d63b5744367b" target="_blank"
+                  rel="noopener noreferrer">Live Dashboard ↗</a>
+                <a class="repo-btn" href="https://github.com/ahmeddelemamm/Medical-Lab-Performance-Dashboard"
+                  target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  GitHub Repo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Football League Database (SQL Server) -->
+          <div class="proj-featured reveal-item" style="--i:2">
+            <div class="frame-stack-container has-stack">
+              <div class="frame-ambient-glow" aria-hidden="true"></div>
+              <a href="https://github.com/ahmeddelemamm/football-league-database" target="_blank" rel="noopener noreferrer"
+                class="project-frame-btn" aria-label="Explore Football League Database on GitHub">
+                <div class="preview-browser-bar">
+                  <div class="browser-left">
+                    <div class="browser-dots">
+                      <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                    </div>
+                    <span class="browser-url">Football League DB — SQL Server</span>
+                  </div>
+                  <span class="frame-badge">14 Tables</span>
+                </div>
+                <div class="frame-thumb-area">
+                  <img id="cardImgFootball" width="1280" height="720"
+                    alt="Football League Database — SQL Server Query & ER Diagram Showcase" loading="eager" />
+                  <div class="frame-hover-overlay">
+                    <svg class="gallery-icon" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                    </svg>
+                    <span>Explore on GitHub ↗</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="proj-content">
+              <span class="proj-badge">SQL Server · Relational Database</span>
+              <h3><a class="plink" href="https://github.com/ahmeddelemamm/football-league-database" target="_blank"
+                  rel="noopener noreferrer">Football League Database</a></h3>
+              <p class="pdesc">A 14-table relational database designed from an ER model, with T-SQL scripts, sample data
+                and a web interface that runs the project's queries.</p>
+              <div class="tag-row">
+                <span class="tag">SQL Server</span>
+                <span class="tag">T-SQL</span>
+                <span class="tag">ERD</span>
+                <span class="tag">Database Design</span>
+              </div>
+              <div class="proj-actions">
+                <button type="button" class="case-btn" onclick="openModal('football')">View Case Study</button>
+                <a class="repo-btn" href="https://github.com/ahmeddelemamm/football-league-database" target="_blank"
+                  rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  GitHub Repo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Salla Call Center Performance (Power BI) -->
+          <div class="proj-featured reveal-item" style="--i:3">
+            <div class="frame-stack-container has-stack">
+              <div class="frame-ambient-glow" aria-hidden="true"></div>
+              <a href="https://github.com/ahmeddelemamm/Salla-Call-Center-Performance-Dashboard" target="_blank"
+                rel="noopener noreferrer" class="project-frame-btn" aria-label="Explore Salla Call Center Performance on GitHub">
+                <div class="preview-browser-bar">
+                  <div class="browser-left">
+                    <div class="browser-dots">
+                      <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                    </div>
+                    <span class="browser-url">Salla Call Center — Power BI</span>
+                  </div>
+                  <span class="frame-badge">3 Pages</span>
+                </div>
+                <div class="frame-thumb-area">
+                  <img id="cardImgSalla" width="1200" height="675" alt="Salla Call Center Dashboard" loading="lazy" />
+                  <div class="frame-hover-overlay">
+                    <svg class="gallery-icon" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                    </svg>
+                    <span>Explore on GitHub ↗</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="proj-content">
+              <span class="proj-badge">Power BI · Business Intelligence</span>
+              <h3><a class="plink" href="https://github.com/ahmeddelemamm/Salla-Call-Center-Performance-Dashboard"
+                  target="_blank" rel="noopener noreferrer">Salla Call Center Performance</a></h3>
+              <p class="pdesc">A multi-page Power BI report analyzing call center performance for Salla — tracking call
+                volumes, agent resolution rates, SLA adherence, and customer satisfaction.</p>
+              <div class="tag-row">
+                <span class="tag">Power BI</span>
+                <span class="tag">DAX</span>
+                <span class="tag">Data Modeling</span>
+                <span class="tag">Call Center Analytics</span>
+                <span class="tag">KPI Analysis</span>
+              </div>
+              <div class="proj-actions">
+                <button class="case-btn" onclick="openModal('salla')">View Case Study</button>
+                <a class="repo-btn" href="https://github.com/ahmeddelemamm/Salla-Call-Center-Performance-Dashboard"
+                  target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  GitHub Repo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Retail Sales Analytics (Excel) -->
+          <div class="proj-featured reveal-item" style="--i:4">
+            <div class="frame-stack-container has-stack">
+              <div class="frame-ambient-glow" aria-hidden="true"></div>
+              <a href="https://github.com/ahmeddelemamm/Retail-Sales-Analytics-Excel" target="_blank" rel="noopener noreferrer"
+                class="project-frame-btn" aria-label="Explore Retail Sales Analytics on GitHub">
+                <div class="preview-browser-bar">
+                  <div class="browser-left">
+                    <div class="browser-dots">
+                      <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                    </div>
+                    <span class="browser-url">Retail Dashboard — Excel</span>
+                  </div>
+                  <span class="frame-badge">6 Pages</span>
+                </div>
+                <div class="frame-thumb-area">
+                  <img id="cardImgRetail" width="1332" height="724" alt="Retail Sales Analytics Dashboard"
+                    loading="lazy" />
+                  <div class="frame-hover-overlay">
+                    <svg class="gallery-icon" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                    </svg>
+                    <span>Explore on GitHub ↗</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="proj-content">
+              <span class="proj-badge">Microsoft Excel · End-to-End Analytics</span>
+              <h3><a class="plink" href="https://github.com/ahmeddelemamm/Retail-Sales-Analytics-Excel" target="_blank"
+                  rel="noopener noreferrer">Retail Sales Analytics</a></h3>
+              <p class="pdesc">A complete retail data analysis project — from data preparation and transformation in
+                Excel through KPI development to a six-page interactive dashboard.</p>
+              <div class="tag-row">
+                <span class="tag">Excel</span>
+                <span class="tag">Power Query</span>
+                <span class="tag">KPI Analysis</span>
+                <span class="tag">Customer Analytics</span>
+                <span class="tag">Interactive Dashboard</span>
+              </div>
+              <div class="proj-actions">
+                <button class="case-btn" onclick="openModal('retail')">View Case Study</button>
+                <a class="repo-btn" href="https://github.com/ahmeddelemamm/Retail-Sales-Analytics-Excel" target="_blank"
+                  rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  GitHub Repo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- See All Projects CTA -->
+        <div class="projects-all-cta reveal-item" style="--i:3">
+          <a class="see-all-btn" href="https://github.com/ahmeddelemamm?tab=repositories" target="_blank"
+            rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+            </svg>
+            <span>Explore All Projects on GitHub</span>
+            <span style="font-weight:900;">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. TRAINING & CERTIFICATIONS (linen background) -->
+    <!-- Experience -->
+    <section id="experience" class="light-section">
+      <div class="wrap">
+        <div class="section-head reveal-item" style="--i:0">
+          <div class="kicker">Career Path</div>
+          <h2 class="section-title">Experience</h2>
+          <p>Practical analytical experience and real-world project delivery.</p>
+        </div>
+        <div id="experienceTimeline" class="timeline"></div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="light-section">
+      <div class="wrap">
+        <div class="section-head reveal-item" style="--i:0">
+          <div class="kicker">Credentials</div>
+          <h2 class="section-title">Certifications</h2>
+          <p>Certifications and training in data analytics, business intelligence and data engineering.</p>
+        </div>
+        <div id="certificationsGrid" class="cert-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT SECTION (forest background) -->
+    <section id="contact" class="dark-section">
+      <div class="wrap">
+        <div class="section-head reveal-item" style="--i:0">
+          <div class="kicker">Contact</div>
+          <h2 class="section-title">Let's work with data.</h2>
+          <p>Have a dataset, dashboard, or analysis task in mind? Drop a message through the form or get in touch via
+            any of the direct channels below.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Direct Channels -->
+          <div class="contact-channels-col reveal-item" style="--i:1">
+            <div class="kicker" style="margin-bottom:8px;">Direct Channels</div>
+            <h3 class="contact-col-heading">Connect Directly</h3>
+            <p style="color:rgba(255,255,255,0.7);font-size:14.5px;margin-bottom:20px;">Direct channels for quick calls,
+              chats, and freelance hiring:</p>
+
+            <div class="contact-links">
+              <a class="clink" href="mailto:ahmeddelemamm@gmail.com"
+                aria-label="Send an email to ahmeddelemamm@gmail.com">
+                <div>
+                  <div class="clink-label">Direct Email</div>
+                  <div class="clink-val">ahmeddelemamm@gmail.com</div>
+                </div>
+                <span class="clink-arrow">↗</span>
+              </a>
+              <button type="button" class="clink" onclick="openPhoneChoice()"
+                aria-label="Contact Ahmed by phone or WhatsApp at +20 120 260 1537">
+                <div>
+                  <div class="clink-label">Direct Phone / WhatsApp</div>
+                  <div class="clink-val">+20 120 260 1537</div>
+                </div>
+                <span class="clink-arrow">↗</span>
+              </button>
+              <a class="clink" href="https://www.linkedin.com/in/ahmeddelemam" target="_blank" rel="noopener noreferrer"
+                aria-label="Open Ahmed Ibrahim Elemam LinkedIn profile in a new tab">
+                <div>
+                  <div class="clink-label">LinkedIn Profile</div>
+                  <div class="clink-val">Show Profile</div>
+                </div>
+                <span class="clink-arrow">↗</span>
+              </a>
+              <a class="clink" href="https://github.com/ahmeddelemamm" target="_blank" rel="noopener noreferrer"
+                aria-label="Open Ahmed Ibrahim Elemam GitHub profile in a new tab">
+                <div>
+                  <div class="clink-label">GitHub Repositories</div>
+                  <div class="clink-val">Show Repositories</div>
+                </div>
+                <span class="clink-arrow">↗</span>
+              </a>
+              <button type="button" class="clink" onclick="openFreelanceChoice()"
+                aria-label="Open Ahmed Ibrahim Elemam freelance profiles">
+                <div>
+                  <div class="clink-label">Freelance Profiles</div>
+                  <div class="clink-val">Upwork, Mostaql, Khamsat &amp; more</div>
+                </div>
+                <span class="clink-arrow">↗</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: Direct Send Message Form -->
+          <div class="contact-form-col reveal-item" style="--i:2">
+            <div class="contact-form-card">
+              <div class="form-head">
+                <div class="kicker" style="margin-bottom:4px;">Quick Message</div>
+                <h3>Send a Message</h3>
+                <p>Send a message directly to my inbox — no email client required.</p>
+              </div>
+
+              <form id="directMessageForm" action="https://formsubmit.co/ahmeddelemamm@gmail.com" method="POST">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="formName">Name</label>
+                    <input type="text" id="formName" name="name" class="form-control" placeholder="Your name">
+                  </div>
+                  <div class="form-group">
+                    <label for="formEmail">Email</label>
+                    <input type="email" id="formEmail" name="email" class="form-control" required
+                      placeholder="you@example.com">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="formSubject">Subject</label>
+                  <input type="text" id="formSubject" name="_subject" class="form-control" required
+                    placeholder="Project inquiry, consultation...">
+                </div>
+
+                <div class="form-group">
+                  <label for="formMessage">Message</label>
+                  <textarea id="formMessage" name="message" class="form-control" rows="4" required
+                    placeholder="Write your message here..."></textarea>
+                </div>
+
+                <button type="submit" id="formSubmitBtn" class="form-submit-btn" style="width:100%;">
+                  <svg style="width:17px;height:17px;flex-shrink:0;" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                  <span>Send Message</span>
+                </button>
+
+                <div id="formStatus" class="form-status"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 8. FOOTER -->
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Ahmed Ibrahim Elemam</span>
+      <span>Data Analysis · Dashboards · Decision Insights</span>
+    </div>
+  </footer>
+
+  <!-- MODALS -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" onclick="closeModal()" aria-label="Close dialog">×</button>
+      <h3 id="modalTitle"></h3>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    // ============================================================
+    // 1. DATA DEFINITIONS
+    // ============================================================
+    const experienceData = [
+      {
+        role: 'Data Analytics Intern',
+        org: 'NextGen Institute',
+        type: 'Internship',
+        dates: 'Oct 2026 – Nov 2026',
+        location: 'Remote',
+        current: false,
+        summary: 'Completed a 30-hour Data Analytics Internship Program with weekly analysis tasks in Excel, Power BI and SQL. Delivered a Looker Studio dashboard as the final project.',
+        stat: '30-hour program',
+        tags: ['Excel', 'Power BI', 'SQL', 'Looker Studio']
+      },
+      {
+        role: 'Data Analysis Trainee',
+        org: 'National Telecommunication Institute (NTI), ITIDA Training Program',
+        type: '',
+        dates: 'Jun 2026 – Sep 2026',
+        location: 'Tanta',
+        current: false,
+        summary: '120-hour program (90 technical, 30 soft skills) covering data cleaning, transformation, visualization and dashboards with Excel, SQL Server, Python and Power BI.',
+        stat: '120h — 90 technical + 30 soft skills',
+        details: [
+          {
+            label: 'Technical',
+            text: 'Hands-on data cleaning, transformation, visualization, and dashboards using Excel, SQL Server, Python, and Power BI.'
+          },
+          {
+            label: 'Soft skills',
+            text: 'Communication, teamwork, presentation, critical thinking, and problem-solving through simulated business scenarios.'
+          }
+        ],
+        tags: ['Data Cleaning', 'Data Transformation', 'Data Visualization', 'Excel', 'SQL Server', 'Python', 'Power BI']
+      }
+    ];
+
+    const certificationsData = [
+      {
+        name: 'Google Data Analytics Professional Certificate',
+        issuer: 'Coursera',
+        year: 'May 2026',
+        url: '',
+        featured: true
+      },
+      {
+        name: 'Data Engineering Bootcamp',
+        issuer: 'Data PIII',
+        year: 'Aug. 2026',
+        url: '',
+        featured: false
+      },
+      {
+        name: 'McKinsey Forward Program',
+        issuer: 'McKinsey & Company',
+        year: 'Jun. 2026',
+        url: '',
+        featured: false
+      },
+      {
+        name: 'Freelance Data Analysis Bootcamp',
+        issuer: 'Creativa Innovation Hub (ITIDA)',
+        year: 'Apr. 2026',
+        url: '',
+        featured: false
+      }
+    ];
+
+    function getOrgInitials(str) {
+      if (!str) return '';
+      const s = str.toLowerCase();
+      if (s.includes('data piii')) return 'DP';
+      if (s.includes('mckinsey')) return 'MCK';
+      if (s.includes('coursera')) return 'CO';
+      if (s.includes('creativa')) return 'CR';
+      if (s.includes('nextgen')) return 'NGI';
+      if (s.includes('programmingadvices')) return 'PA';
+      if (s.includes('google')) return 'G';
+      const match = str.match(/\(([^)]+)\)/);
+      if (match) return match[1];
+      const words = str.split(/[\s&—-]+/).filter(Boolean);
+      if (words.length === 1) return words[0].slice(0, 2).toUpperCase();
+      return words.map(w => w[0]).join('').slice(0, 3).toUpperCase();
+    }
+
+    function renderExperience() {
+      const container = document.getElementById('experienceTimeline');
+      if (!container) return;
+
+      container.innerHTML = experienceData.map((entry, idx) => {
+        const initials = getOrgInitials(entry.org);
+        const hasDetails = Array.isArray(entry.details) && entry.details.length > 0;
+        const detailsId = `exp-details-${idx}`;
+
+        return `
+          <div class="timeline-item reveal-item" style="--i: ${idx}">
+            <div class="exp-card">
+              <div class="exp-card-header">
+                <div class="exp-org-badge">${initials}</div>
+                <div class="exp-heading-col">
+                  <div class="exp-role-row">
+                    <h3 class="exp-role">${entry.role}</h3>
+                    ${entry.current ? '<span class="exp-present-badge">Present</span>' : ''}
+                  </div>
+                  <div class="exp-meta">
+                    <span class="exp-org">${entry.org}</span>
+                    ${entry.type ? `<span class="exp-meta-sep">·</span><span class="exp-type">${entry.type}</span>` : ''}
+                  </div>
+                  <div class="exp-submeta">
+                    <span class="exp-dates">${entry.dates}</span>
+                    <span class="exp-meta-sep">·</span>
+                    <span class="exp-location">${entry.location}</span>
+                  </div>
+                </div>
+              </div>
+
+              ${entry.stat ? `
+                <div class="exp-stat-chip">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  <span>${entry.stat}</span>
+                </div>
+              ` : ''}
+
+              <p class="exp-summary">${entry.summary}</p>
+
+              ${hasDetails ? `
+                <button type="button" class="exp-toggle-btn" aria-expanded="false" aria-controls="${detailsId}">
+                  <span class="exp-toggle-text">See more</span>
+                  <span style="font-size:12px;">▾</span>
+                </button>
+                <div id="${detailsId}" class="exp-details-collapse">
+                  <div class="exp-details-panel">
+                    ${entry.details.map(d => `
+                      <div class="exp-detail-item">
+                        <strong class="exp-detail-label">${d.label}:</strong>
+                        <span class="exp-detail-text">${d.text}</span>
+                      </div>
+                    `).join('')}
+                  </div>
+                </div>
+              ` : ''}
+
+              <div class="tag-row exp-tags">
+                ${(entry.tags || []).map(t => `<span class="tag">${t}</span>`).join('')}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderCertifications() {
+      const container = document.getElementById('certificationsGrid');
+      if (!container) return;
+
+      container.innerHTML = certificationsData.map((cert, idx) => {
+        const initials = getOrgInitials(cert.issuer);
+        const isFeatured = Boolean(cert.featured);
+
+        return `
+          <div class="cert-card reveal-item ${isFeatured ? 'featured' : ''}" style="--i: ${idx}">
+            <div class="cert-card-top">
+              <div class="cert-badge">${initials}</div>
+              <div class="cert-meta-right">
+                ${isFeatured ? '<span class="cert-featured-tag">Featured</span>' : ''}
+                ${cert.year ? `<span class="cert-year-tag">${cert.year}</span>` : ''}
+              </div>
+            </div>
+            <div class="cert-card-body">
+              <h3 class="cert-name">${cert.name}</h3>
+              <div class="cert-issuer">${cert.issuer}</div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Initial Render of dynamic sections
+    renderExperience();
+    renderCertifications();
+
+    // Toggle experience details
+    document.addEventListener('click', function (e) {
+      const btn = e.target.closest('.exp-toggle-btn');
+      if (!btn) return;
+      e.preventDefault();
+      const panelId = btn.getAttribute('aria-controls');
+      const panel = document.getElementById(panelId);
+      if (!panel) return;
+      const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+      const nextState = !isExpanded;
+      btn.setAttribute('aria-expanded', String(nextState));
+      const textSpan = btn.querySelector('.exp-toggle-text');
+      if (textSpan) textSpan.textContent = nextState ? 'See less' : 'See more';
+      panel.classList.toggle('expanded', nextState);
+    });
+
+    // ============================================================
+    // 2. NAVIGATION (data-target + smooth scroll) & SCROLLSPY
+    // ============================================================
+    document.querySelectorAll('[data-target]').forEach(el => {
+      el.addEventListener('click', function (e) {
+        e.preventDefault();
+        const id = this.getAttribute('data-target');
+        const target = document.getElementById(id);
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // ScrollSpy driving the active lime pill on segmented bar
+    (function initScrollSpy() {
+      const navItems = document.querySelectorAll('.nav-pill[data-target]');
+      const sectionIds = ['about', 'skills', 'services', 'projects', 'experience', 'certifications', 'contact'];
+      const sections = sectionIds.map(id => document.getElementById(id)).filter(Boolean);
+
+      if ('IntersectionObserver' in window && sections.length > 0) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              const visibleId = entry.target.id;
+              navItems.forEach(btn => {
+                btn.classList.toggle('active', btn.getAttribute('data-target') === visibleId);
+              });
+            }
+          });
+        }, {
+          rootMargin: '-20% 0px -55% 0px',
+          threshold: 0
+        });
+
+        sections.forEach(sec => observer.observe(sec));
+      }
+    })();
+
+    // Scroll Progress Bar (3px lime fixed top)
+    window.addEventListener('scroll', function () {
+      const scrollTop = window.scrollY || document.documentElement.scrollTop;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const percent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      const bar = document.getElementById('scrollProgressBar');
+      if (bar) {
+        bar.style.width = Math.min(100, Math.max(0, percent)) + '%';
+      }
+    }, { passive: true });
+
+    // ============================================================
+    // 3. SCROLL-TRIGGERED ANIMATIONS & HERO REVEAL
+    // ============================================================
+    // Hero line-by-line reveal on load
+    function triggerHeroReveal() {
+      const headline = document.getElementById('heroHeadline');
+      if (headline) {
+        headline.classList.add('hero-revealed');
+      }
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', triggerHeroReveal);
+    } else {
+      triggerHeroReveal();
+    }
+
+    // IntersectionObserver scroll reveal for all .reveal-item
+    (function initScrollReveal() {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      if (!('IntersectionObserver' in window)) return;
+
+      const items = document.querySelectorAll('.reveal-item');
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.15,
+        rootMargin: '0px 0px -40px 0px'
+      });
+
+      items.forEach(el => observer.observe(el));
+    })();
+
+    // ============================================================
+    // 4. CV PREVIEW
+    // ============================================================
+    // Ensure all remaining rel="noopener noreferrer" become rel="noopener noreferrer"
+
+    // ============================================================
+    // 5. CASE STUDY & CONTACT MODALS
+    // ============================================================
+    // Embedded WebP Base64 Project Dashboard Images (Defined once, used in cards & modals)
+    const medicalLabImg = 'Images/medical-lab-executive.png';
+    const footballErImg = 'Images/football-league-showcase.png';
+    const retailDashboardImg = 'Images/retail-dashboard.webp';
+    const sallaDashboardImg = 'Images/salla-dashboard.webp';
+
+    // Populate project card images from single-source variables
+    function populateProjectImages() {
+      const elMedicalLab = document.getElementById('cardImgMedicalLab');
+      if (elMedicalLab) elMedicalLab.src = medicalLabImg;
+      const elFootball = document.getElementById('cardImgFootball');
+      if (elFootball) elFootball.src = footballErImg;
+      const elRetail = document.getElementById('cardImgRetail');
+      if (elRetail) elRetail.src = retailDashboardImg;
+      const elSalla = document.getElementById('cardImgSalla');
+      if (elSalla) elSalla.src = sallaDashboardImg;
+    }
+    populateProjectImages();
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', populateProjectImages);
+    }
+
+    const caseStudies = {
+      medical: {
+        title: 'Medical Lab Performance Dashboard',
+        image: medicalLabImg,
+        repoUrl: 'https://github.com/ahmeddelemamm/Medical-Lab-Performance-Dashboard',
+        liveUrl: 'https://datastudio.google.com/reporting/bedd0868-b727-4a65-9711-d63b5744367b',
+        steps: [
+          ['Objective', 'Give a medical lab network a clear view of SLA delays, revenue and discount leakage across its branches.'],
+          ['Data Understanding', '3,000 lab orders from 1,480 patients across 4 branches (Jun 1 – Nov 30, 2026), one row per order. Audited the data and engineered new features before building the KPIs.'],
+          ['Analysis', 'Designed KPIs and calculated fields for SLA performance, revenue and discounts, and cross-checked every dashboard KPI against an independent calculation in Python (pandas).'],
+          ['Key Insights', 'Medical Syndicate receives the largest total discount (45.5K EGP at 30%). Cash patients are worth more per order, with an average order value of 291.7 EGP versus 202.5 EGP for Medical Syndicate.'],
+          ['Dashboard', 'Three-page Looker Studio dashboard: Executive, Operations and Finance.']
+        ]
+      },
+      football: {
+        title: 'Football League Database',
+        image: footballErImg,
+        repoUrl: 'https://github.com/ahmeddelemamm/football-league-database',
+        steps: [
+          ['Objective', "Design a relational database that organizes a football league's data and supports querying it reliably."],
+          ['Data Understanding', "Identified the league's entities and relationships and modeled them in an ER diagram, then mapped it to a relational schema."],
+          ['Analysis', 'Implemented the schema in SQL Server with T-SQL scripts for table creation, data insertion and operations.'],
+          ['Key Design Decisions', 'Structured the data into 14 tables, including dedicated tables for persons, player positions, season clubs and appearances.'],
+          ['Application', "A web interface connected to SQL Server that runs the project's queries."]
+        ]
+      },
+      retail: {
+        title: 'Retail Sales Analytics',
+        image: retailDashboardImg,
+        repoUrl: 'https://github.com/ahmeddelemamm/Retail-Sales-Analytics-Excel',
+        steps: [
+          ['Objective', 'Turn a large, unstructured retail dataset into a decision-ready reporting asset.'],
+          ['Data Preparation', 'Cleaned and structured raw retail records, resolved missing values, standardized formats, and built dimensional lookup tables in Excel and Power Query.'],
+          ['Analysis', 'Explored sales trends, customer segments, and product performance using pivot tables, dynamic formulas, and summary metrics.'],
+          ['Key Insights', 'Identified top-performing categories, seasonal demand swings, and high-value customer groups driving majority volume.'],
+          ['Dashboard', 'Delivered a six-page interactive dashboard covering overview, sales performance, customer analytics, and product breakdown with slicers.']
+        ]
+      },
+      salla: {
+        title: 'Salla Call Center Performance',
+        image: sallaDashboardImg,
+        repoUrl: 'https://github.com/ahmeddelemamm/Salla-Call-Center-Performance-Dashboard',
+        steps: [
+          ['Objective', 'Give Salla a clear, multi-page view of call center performance, agent productivity, and customer satisfaction.'],
+          ['Data Understanding', 'Worked with a clean, ready dataset — explored and understood the schema, relationships, and operational metrics.'],
+          ['Analysis', 'Built DAX measures to track call volume, resolution rates, average handle time, SLA adherence, and customer satisfaction scores.'],
+          ['Key Insights', 'Highlighted top and underperforming agents, peak call volume windows, and channels with the lowest first-contact resolution.'],
+          ['Dashboard', 'Multi-page Power BI report covering overview, agent performance, and call volume trends.']
+        ]
+      }
+    };
+
+    let lastActiveModalTrigger = null;
+
+    function showModalBackdrop() {
+      lastActiveModalTrigger = document.activeElement;
+      document.getElementById('modalBackdrop').classList.add('open');
+      const closeBtn = document.querySelector('.modal-close');
+      if (closeBtn) closeBtn.focus();
+    }
+
+    function openModal(key) {
+      const data = caseStudies[key];
+      if (!data) return;
+      document.getElementById('modalTitle').textContent = data.title;
+      let imgHtml = '';
+      if (data.image) {
+        imgHtml = `
+          <div style="position:relative;margin-bottom:20px;border-radius:14px;overflow:hidden;box-shadow:var(--hairline-light);">
+            <img src="${data.image}" alt="${data.title}" style="width:100%;height:auto;display:block;" />
+          </div>
+        `;
+      }
+      document.getElementById('modalBody').innerHTML = imgHtml + data.steps.map(s =>
+        `<div class="modal-step"><div class="k">${s[0].toUpperCase()}</div><div class="v">${s[1]}</div></div>`
+      ).join('');
+      showModalBackdrop();
+    }
+
+    function closeModal() {
+      const backdrop = document.getElementById('modalBackdrop');
+      if (!backdrop || !backdrop.classList.contains('open')) return;
+      backdrop.classList.remove('open');
+      if (lastActiveModalTrigger && typeof lastActiveModalTrigger.focus === 'function') {
+        lastActiveModalTrigger.focus();
+      }
+    }
+
+    document.getElementById('modalBackdrop').addEventListener('click', e => {
+      if (e.target.id === 'modalBackdrop') closeModal();
+    });
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    function openPhoneChoice() {
+      document.getElementById('modalTitle').textContent = 'Reach Ahmed';
+      document.getElementById('modalBody').innerHTML = `
+        <p style="color:var(--slate);font-size:15px;margin-bottom:16px;">+20 120 260 1537</p>
+        <a class="contact-choice-btn" href="tel:+201202601537">Direct Phone Call <span>↗</span></a>
+        <a class="contact-choice-btn" href="https://wa.me/201202601537" target="_blank" rel="noopener noreferrer">WhatsApp Message <span>↗</span></a>
+      `;
+      showModalBackdrop();
+    }
+
+    function openFreelanceChoice() {
+      document.getElementById('modalTitle').textContent = 'Freelance Platforms';
+      document.getElementById('modalBody').innerHTML = `
+        <p style="color:var(--slate);font-size:15px;margin-bottom:16px;">Explore freelance profiles and client reviews:</p>
+        <a class="contact-choice-btn" href="https://www.upwork.com/freelancers/~018f97b695191f6920" target="_blank" rel="noopener noreferrer">Upwork Profile <span>↗</span></a>
+        <a class="contact-choice-btn" href="https://mostaql.com/u/ahmeddelemam" target="_blank" rel="noopener noreferrer">Mostaql Profile <span>↗</span></a>
+        <a class="contact-choice-btn" href="https://khamsat.com/user/ahmeddelemam" target="_blank" rel="noopener noreferrer">Khamsat Profile <span>↗</span></a>
+        <a class="contact-choice-btn" href="https://nafezly.com/u/ahmeddelemam" target="_blank" rel="noopener noreferrer">Nafezly Profile <span>↗</span></a>
+      `;
+      showModalBackdrop();
+    }
+
+    // ============================================================
+    // 6. DIRECT FORM SUBMISSION (FormSubmit AJAX)
+    // ============================================================
+    const directMsgForm = document.getElementById('directMessageForm');
+    if (directMsgForm) {
+      directMsgForm.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        const btn = document.getElementById('formSubmitBtn');
+        const statusBox = document.getElementById('formStatus');
+        const nameVal = document.getElementById('formName').value.trim();
+        const emailVal = document.getElementById('formEmail').value.trim();
+        const subjectVal = document.getElementById('formSubject').value.trim();
+        const messageVal = document.getElementById('formMessage').value.trim();
+
+        if (!nameVal || !emailVal || !subjectVal || !messageVal) {
+          statusBox.className = 'form-status error';
+          statusBox.textContent = 'Please fill out all fields before sending.';
+          return;
+        }
+
+        const origBtnHtml = btn.innerHTML;
+        btn.disabled = true;
+        btn.innerHTML = '<span>Sending...</span>';
+        statusBox.className = 'form-status';
+        statusBox.textContent = '';
+
+        try {
+          const response = await fetch('https://formsubmit.co/ajax/ahmeddelemamm@gmail.com', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify({
+              name: nameVal,
+              email: emailVal,
+              _subject: subjectVal,
+              message: messageVal,
+              _template: 'table'
+            })
+          });
+
+          const data = await response.json();
+          const isSuccess = data && (data.success === 'true' || data.success === true);
+          if (response.ok && isSuccess) {
+            statusBox.className = 'form-status success';
+            statusBox.textContent = 'Thank you! Your message has been sent successfully.';
+            directMsgForm.reset();
+          } else {
+            statusBox.className = 'form-status error';
+            statusBox.textContent = 'Could not send automatically. Please email directly at ahmeddelemamm@gmail.com.';
+          }
+        } catch (err) {
+          statusBox.className = 'form-status error';
+          statusBox.textContent = 'Network error. Please email directly at ahmeddelemamm@gmail.com.';
+        } finally {
+          btn.disabled = false;
+          btn.innerHTML = origBtnHtml;
+        }
+      });
+    }
+
+    // ============================================================
+    // 7. INTERACTIVE CURSOR GLOW (Tracks mouse with smooth lerp)
+    // ============================================================
+    (function initCursorGlow() {
+      const glow = document.getElementById('cursorGlow');
+      if (!glow) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      if (window.innerWidth <= 768) return;
+
+      let targetX = window.innerWidth / 2, targetY = window.innerHeight / 2;
+      let curX = targetX, curY = targetY;
+
+      window.addEventListener('mousemove', function (e) {
+        targetX = e.clientX;
+        targetY = e.clientY;
+      }, { passive: true });
+
+      function updateGlow() {
+        curX += (targetX - curX) * 0.14;
+        curY += (targetY - curY) * 0.14;
+        glow.style.transform = `translate3d(${curX}px, ${curY}px, 0) translate(-50%, -50%)`;
+        requestAnimationFrame(updateGlow);
+      }
+      updateGlow();
+    })();
+
+  </script>
+</body>
+
+</html>
